@@ -24,7 +24,7 @@ Acoustic eigenmodes of a closed cylindrical cavity
    * - 項目
      - 設定値
    * - 音速 :math:`c`
-     - 340,000 mm/s
+     - 340 m/s
    * - 要素・節点
      - 1次四面体（Elmer 504）18,485要素、5,049節点
    * - ソルバ
@@ -38,6 +38,8 @@ Acoustic eigenmodes of a closed cylindrical cavity
 
    p_n(z) \propto \cos\!\left(\frac{n\pi z}{L}\right), \qquad
    f_n = \frac{n c}{2L}, \qquad n=0,1,2,\ldots
+
+内径10 mmの剛壁円筒では、最初の非平面モードの固有振動数は約19.9 kHzであり、軸方向10次の固有振動数（Elmerによる計算値は約17.12 kHz）よりも高いため、ゼロモードを含む低次の11モードは断面内で音圧が一様となります。
 
 結果と考察
 ----------
